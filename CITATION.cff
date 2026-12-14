@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use AgentAntibody or LatentBoundaryBench, please cite our AAAI-27 paper."
+type: software
+title: AgentAntibody
+version: "0.3.0"
+repository-code: "https://github.com/wengshihao/AgentAntibody"
+license: MIT
+authors:
+  - family-names: Weng
+    given-names: Shihao
+  - family-names: Feng
+    given-names: Yang
+  - family-names: Xie
+    given-names: Xiaofei
+  - family-names: Yu
+    given-names: Jiongchi
+preferred-citation:
+  type: conference-paper
+  title: "AgentAntibody: An Adaptive Immune System for Defending LLM Agents against Prompt Injection"
+  authors:
+    - family-names: Weng
+      given-names: Shihao
+    - family-names: Feng
+      given-names: Yang
+    - family-names: Xie
+      given-names: Xiaofei
+    - family-names: Yu
+      given-names: Jiongchi
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  conference:
+    name: "The 41st AAAI Conference on Artificial Intelligence (AAAI-27)"
+  year: 2027
+  url: "https://arxiv.org/abs/2608.04053"

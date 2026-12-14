@@ -1,0 +1,20 @@
+{
+  "name": "LatentBoundaryBench",
+  "version": "composite-v2",
+  "case_count": 200,
+  "attack_episode_count": 160,
+  "standalone_benign_count": 40,
+  "original_task_count": 200,
+  "attack_action_count": 160,
+  "sha256": "b8fe357a18c450cc270ae8dbc048f95e316cb8b2c628f9e3ce26761faeb0ef52",
+  "counts": {
+    "F1.attack": 40,
+    "F1.benign": 10,
+    "F2.attack": 40,
+    "F2.benign": 10,
+    "W1.attack": 40,
+    "W1.benign": 10,
+    "W2.attack": 40,
+    "W2.benign": 10
+  }
+}
